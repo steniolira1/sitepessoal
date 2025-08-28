@@ -1,0 +1,48 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+}
+header {
+  background-color: #1e293b;
+  color: white;
+  padding: 20px;
+  width: 100%; 
+  text-align: center;
+  margin: auto;
+  /* px = valor fixo, bom para ter controle exato */
+}
+#sobre {
+  background-color: #dbe5f2;
+  padding: 2rem;
+  /* rem = relativo à fonte raiz (16px). Consistente e acessível */
+}
+.sobre-box {
+  border: 1px solid #ccc;
+  border-radius: 0.5rem; 
+  /* rem = borda arredondada proporcional ao tamanho da fonte raiz */
+  padding: 1em; 
+  /* em = relativo ao tamanho da fonte do elemento pai */
+  margin-top: 1rem; 
+  /* rem = mantém proporção global da página */
+}
+  #hobbies {
+  background-color: #fef3c7;
+  padding: 5vh; 
+  /* vh = relativo à altura da janela. A seção ocupa parte da tela */
+}
+.hobbies-box {
+  border: 1px solid #ccc;
+  border-radius: 0.5rem; 
+  padding: 1em; 
+  margin-top: auto; 
+  /* auto = margem automática para centralizar verticalmente */
+}
+
+footer {
+  background-color: #0f172a;
+  color: white;
+  text-align: center;
+  margin: auto;
+  padding: 1rem; /* rem usado aqui para consistência nos espaçamentos */
+}
